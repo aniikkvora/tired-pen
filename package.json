@@ -1,0 +1,10 @@
+{
+  "name": "tired-pen",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "python3 serve.py",
+    "test": "node test.js"
+  }
+}
