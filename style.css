@@ -34,12 +34,12 @@ body { overflow-x: clip;
 :is(.waiting, .dark) #controls { translate: -60px 0; opacity: 0; }
 :is(.waiting, .dark) header { translate: 0 -40px; opacity: 0; }
 
-header { grid-area: 1 / 2; justify-self: start; max-width: min(100%, 450px); padding: 14px 22px 16px; background: var(--grain) 0 0 / 80px var(--panel); border-radius: 2px; rotate: -.5deg; box-shadow: 0 1px 2px #0004, 0 10px 18px -8px #0006; position: relative; } /* a card taped to the desk */
+header { grid-area: 1 / 2; justify-self: start; max-width: min(100%, 590px); padding: 12px 24px 14px; background: var(--grain) 0 0 / 80px var(--panel); border-radius: 2px; rotate: -.5deg; box-shadow: 0 1px 2px #0004, 0 10px 18px -8px #0006; position: relative; } /* a card taped to the desk */
 header::before, header::after { content: ''; position: absolute; top: -9px; width: 78px; height: 23px; background: linear-gradient(90deg, #fff4 0 2px, #fff0 6px 72px, #fff4 76px), #f3e3b0b8; box-shadow: 0 1px 2px #0003; }
 header::before { left: -26px; rotate: -34deg; }
 header::after { right: -26px; rotate: 32deg; }
 h1 { margin: 0 0 4px; }
-#title { display: block; width: min(100%, 370px); }
+#title { display: block; width: min(80%, 270px); }
 header p { margin: 0; text-wrap: pretty; }
 header .by { margin-top: 6px; font-size: .875rem; }
 a { color: inherit; text-underline-offset: 3px; }
